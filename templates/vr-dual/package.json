@@ -1,0 +1,8 @@
+{
+  "name": "ouvrai-template-vr-dual",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "ouvrai": "../.."
+  }
+}
